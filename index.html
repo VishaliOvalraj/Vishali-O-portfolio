@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vishali O | Software & Cloud Developer Portfolio</title>
+<style>
+:root { --primary: #2563eb; --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #475569; --border: #e2e8f0; --badge-bg: #eff6ff; --badge-text: #1e40af; }
+[data-theme="dark"] { --primary: #3b82f6; --bg: #0b1120; --card: #1e293b; --text: #f8fafc; --muted: #94a3b8; --border: #334155; --badge-bg: #1e3a8a; --badge-text: #bfdbfe; }
+* { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+nav { position: sticky; top: 0; background: var(--card); border-bottom: 1px solid var(--border); padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; z-index: 100; }
+.logo { font-weight: 700; font-size: 1.2rem; color: var(--primary); text-decoration: none; }
+.nav-right { display: flex; align-items: center; gap: 1.5rem; }
+.nav-links { display: flex; gap: 1.5rem; list-style: none; }
+.nav-links a { text-decoration: none; color: var(--muted); font-weight: 500; }
+.nav-links a:hover { color: var(--primary); }
+.theme-btn { background: var(--bg); border: 1px solid var(--border); color: var(--text); padding: 0.4rem 0.75rem; border-radius: 6px; cursor: pointer; font-weight: 600; }
+.container { max-width: 1050px; margin: 0 auto; padding: 0 1.5rem; }
+header { padding: 4.5rem 0 3.5rem; border-bottom: 1px solid var(--border); }
+.hero-tag { display: inline-block; background: var(--badge-bg); color: var(--badge-text); padding: 0.3rem 0.85rem; border-radius: 999px; font-size: 0.85rem; font-weight: 600; margin-bottom: 1rem; }
+h1 { font-size: 2.75rem; margin-bottom: 1rem; }
+.hero-bio { font-size: 1.1rem; color: var(--muted); max-width: 780px; margin-bottom: 1.75rem; }
+.hero-buttons { display: flex; flex-wrap: wrap; gap: 0.85rem; }
+.btn { padding: 0.7rem 1.3rem; border-radius: 8px; font-weight: 600; text-decoration: none; font-size: 0.95rem; }
+.btn-primary { background: var(--primary); color: #fff; }
+.btn-outline { background: var(--card); color: var(--text); border: 1px solid var(--border); }
+section { padding: 3.5rem 0; }
+.section-title { font-size: 1.65rem; margin-bottom: 2rem; border-left: 4px solid var(--primary); padding-left: 0.75rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; display: flex; flex-direction: column; }
+.badge-sm { font-size: 0.75rem; font-weight: 700; color: var(--primary); text-transform: uppercase; }
+.card h3 { margin: 0.3rem 0 0.75rem; font-size: 1.2rem; }
+.card ul { padding-left: 1.1rem; color: var(--muted); font-size: 0.92rem; margin-bottom: 1.2rem; }
+.card ul li { margin-bottom: 0.4rem; }
+.tags { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: auto; }
+.tag { background: var(--badge-bg); color: var(--badge-text); padding: 0.2rem 0.6rem; border-radius: 5px; font-size: 0.8rem; font-weight: 500; }
+.links { margin-top: 1rem; padding-top: 0.85rem; border-top: 1px solid var(--border); display: flex; gap: 1rem; }
+.links a { color: var(--primary); text-decoration: none; font-size: 0.88rem; font-weight: 600; }
+.list-item { padding: 0.75rem 0; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; gap: 1rem; font-size: 0.95rem; }
+.list-item:last-child { border-bottom: none; }
+.score { background: #dcfce7; color: #166534; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.8rem; font-weight: 600; white-space: nowrap; }
+footer { background: #0f172a; color: #f8fafc; padding: 3rem 1.5rem; text-align: center; margin-top: 2rem; }
+.footer-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 1.5rem; margin: 1.25rem 0; }
+.footer-links a { color: #93c5fd; text-decoration: none; }
+@media (max-width: 700px) { .nav-links { display: none; } h1 { font-size: 2.1rem; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="logo">VISHALI O</a>
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="theme-btn" id="themeBtn">Dark Mode</button>
+  </div>
+</nav>
+
+<header>
+  <div class="container">
+    <span class="hero-tag">B.Tech IT Student • CGPA 8.56 • Smart India Hackathon Participant</span>
+    <h1>Hi, I'm Vishali O</h1>
+    <p class="hero-bio">Information Technology undergraduate at Mepco Schlenk Engineering College with core strengths in Python, C++, full-stack development, and database design. Experienced with DevOps tools and cloud deployment using AWS EC2, Docker, and Kubernetes.</p>
+    <div class="hero-buttons">
+      <a href="#projects" class="btn btn-primary">View Projects</a>
+      <a href="Vishali_O_Resume.pdf" download class="btn btn-outline">Download Resume</a>
+      <a href="https://hackerrank.com" target="_blank" class="btn btn-outline">HackerRank</a>
+      <a href="mailto:vishaliovalraj@gmail.com" class="btn btn-outline">Contact Me</a>
+    </div>
+  </div>
+</header>
+
+<section id="projects">
+  <div class="container">
+    <h2 class="section-title">Featured Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <span class="badge-sm">Smart India Hackathon 2025</span>
+        <h3>SportsTalentAI – AI Sports Assessment</h3>
+        <ul>
+          <li>Full-stack sports talent platform with a React frontend, Spring Boot backend, and Python AI microservice.</li>
+          <li>Implemented JWT authentication with role-based Admin, Coach, and Athlete panels.</li>
+          <li>Built certificates, notification broadcast, video gallery, scout notes, and a performance-based leaderboard.</li>
+          <li>Integrated an AI assistant forwarding requests to the Python AI service; added data seeding and Selenium smoke tests.</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">React</span><span class="tag">Spring Boot</span><span class="tag">Python AI</span><span class="tag">JWT</span><span class="tag">Selenium</span>
+        </div>
+        <div class="links">
+          <a href="https://github.com" target="_blank">GitHub Repo</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="badge-sm">Cloud Deployment & Multiplayer</span>
+        <h3>Battle Arena – Real-Time Multiplayer Game</h3>
+        <ul>
+          <li>Two-player arena game featuring live scoring, HP bars, kill/death tracking, match timer, and connection status.</li>
+          <li>Deployed on AWS EC2 by creating, configuring, and launching the cloud instance independently.</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">AWS EC2</span><span class="tag">Multiplayer</span><span class="tag">Cloud Hosting</span>
+        </div>
+        <div class="links">
+          <a href="https://github.com" target="_blank">GitHub Repo</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="badge-sm">Healthcare Cloud System</span>
+        <h3>Quick Care – Medical Data Management</h3>
+        <ul>
+          <li>Stores patient data in the cloud so medical records can be accessed securely from any authorized hospital.</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">MySQL</span>
+        </div>
+        <div class="links">
+          <a href="https://github.com" target="_blank">GitHub Repo</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="badge-sm">Core Software Engineering</span>
+        <h3>Waste Management System</h3>
+        <ul>
+          <li>Tracks and manages waste produced by a factory, built using Object-Oriented Programming and data structures.</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">C++</span><span class="tag">OOP</span><span class="tag">Data Structures</span>
+        </div>
+        <div class="links">
+          <a href="https://github.com" target="_blank">GitHub Repo</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="container">
+    <h2 class="section-title">Technical Skills & Coursework</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Programming</h3>
+        <div class="tags">
+          <span class="tag">Python</span><span class="tag">Java</span><span class="tag">C++</span><span class="tag">C</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Web & Databases</h3>
+        <div class="tags">
+          <span class="tag">React</span><span class="tag">Spring Boot</span><span class="tag">REST APIs</span><span class="tag">JWT</span><span class="tag">MySQL</span><span class="tag">Database Design</span><span class="tag">Streamlit</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>DevOps & Cloud</h3>
+        <div class="tags">
+          <span class="tag">Docker</span><span class="tag">Jenkins</span><span class="tag">Kubernetes</span><span class="tag">Git</span><span class="tag">AWS EC2</span><span class="tag">Terraform</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Core Concepts & Soft Skills</h3>
+        <div class="tags">
+          <span class="tag">OOP</span><span class="tag">Data Structures</span><span class="tag">Problem-solving</span><span class="tag">Communication</span><span class="tag">Adaptability</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="container">
+    <h2 class="section-title">Education</h2>
+      09/2024 – 05/2028
+B.Tech Information Technology
+Mepco Schlenk Engineering College, Sivakasi
+CGPA: 8.56
+2024
+Higher Secondary Education
+M.S.R Higher Secondary School, Madurai
+Score: 91.56%
+Certifications & Achievements
+
+Introduction to Industry 4.0 and Industrial Internet of Things — NPTEL (2026)Score: 80%
+Introduction to Internet of Things — NPTEL (2026)Score: 76%
+Foundation of R Software — NPTEL (2025)Score: 70%
+Academic Excellence Award — Mepco Schlenk Engineering College (2025)
+IEEE Student Member — Joined 02/2026
+
+Let's Connect
+Tamil Nadu, India
+vishaliovalraj@gmail.com
++91 9585256442
+HackerRank Profile
+© 2026 Vishali O. All rights reserved.
+const btn = document.getElementById('themeBtn');
+btn.addEventListener('click', () => {
+const html = document.documentElement;
+const next = html.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+html.setAttribute('data-theme', next);
+btn.textContent = next === 'light' ? 'Dark Mode' : 'Light Mode';
+});
